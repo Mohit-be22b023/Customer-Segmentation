@@ -142,18 +142,7 @@ Segment names are assigned **programmatically after profiling** — from spend r
 | `customer_features.csv` | 39,848 customers × 6 engineered features |
 | `customer_clusters.csv` | Same customers with `Cluster` and `Segment` labels |
 | `cluster_profile.csv` | Cluster-level summary table |
-| `README.md` | This file |
 
-## Running it
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-jupyter notebook Ecommerce_Customer_Segmentation_KMeans.ipynb
-```
-
-Place `sales.csv`, `products.csv` and `customers.csv` in the same folder as the notebook — the data path falls back to the working directory automatically, so no edits are needed. Every random operation is seeded with `random_state=42`, so a re-run reproduces the numbers above exactly. Full execution takes a few minutes, mostly the silhouette and stability loops.
-
----
 
 ## Limitations
 
